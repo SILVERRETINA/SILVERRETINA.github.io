@@ -177,7 +177,9 @@ section{padding:clamp(64px,9vw,116px) 0;scroll-margin-top:150px}
 .contact-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(32px,6vw,80px);align-items:start}
 @media(max-width:820px){.contact-grid{grid-template-columns:1fr}}
 .contact h2{font-size:clamp(40px,7vw,84px);font-weight:900;text-transform:uppercase;line-height:1}
-.contact .mail{display:inline-block;margin-top:28px;font-size:clamp(19px,3.4vw,30px);font-weight:700;color:var(--silver);text-decoration:none;border-bottom:2px solid #3a3a42;padding:8px 0;min-height:44px;word-break:break-all}
+.contact .mail-list{margin-top:30px;display:flex;flex-direction:column;gap:22px;align-items:flex-start}
+.contact .mail-label{display:block;font-size:11.5px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--silver2);margin-bottom:2px}
+.contact .mail{display:inline-block;font-size:clamp(19px,3.4vw,30px);font-weight:700;color:var(--silver);text-decoration:none;border-bottom:2px solid #3a3a42;padding:8px 0;min-height:44px;word-break:break-all}
 .contact .mail:hover{color:#fff;border-color:#fff}
 .contact .addr{margin-top:26px;color:var(--muted);font-size:15.5px;line-height:1.7}
 footer{border-top:1px solid var(--line);padding:34px 0 44px;color:var(--dim);font-size:13px}
@@ -291,7 +293,12 @@ footer .brand{color:var(--muted)}
   <div>
     <p class="tag">Contact</p>
     <h2>Build a world<br>with us.</h2>
-    <a class="mail" href="mailto:michael@silverretina.com">michael@silverretina.com</a>
+    <div class="mail-list">
+      <div><span class="mail-label">Michael W. Crigler</span>
+        <a class="mail" href="mailto:michael@silverretina.com">michael@silverretina.com</a></div>
+      <div><span class="mail-label">Services inquiries</span>
+        <a class="mail" href="mailto:services@silverretina.com">services@silverretina.com</a></div>
+    </div>
     <p class="addr">Silver Retina Studios, LLC<br>PO Box 32, Roswell, GA 30077<br>silverretina.com</p>
   </div>
       <aside class="resume">

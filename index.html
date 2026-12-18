@@ -112,6 +112,11 @@ section{padding:clamp(64px,9vw,116px) 0;scroll-margin-top:150px}
 .facts div{display:flex;justify-content:space-between;gap:24px;padding:13px 0;border-bottom:1px solid var(--line);font-size:14.5px}
 .facts dt{color:var(--dim);letter-spacing:.14em;text-transform:uppercase;font-size:12px;font-weight:700;padding-top:2px}
 .facts dd{text-align:right;font-weight:600}
+.facts dd a{color:var(--silver);text-decoration:none;border-bottom:1px solid #3a3a42;padding-bottom:2px}
+.facts dd a:hover{color:#fff;border-color:#fff}
+.book-actions{margin-top:30px;display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.book-actions .btn{gap:10px}
+.book-actions .btn .arrow{font-size:16px;line-height:1}
 
 /* credits */
 .credits{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
@@ -235,7 +240,11 @@ footer .brand{color:var(--muted)}
         <div><dt>Format</dt><dd>eBook · Limited Edition Hardcover</dd></div>
         <div><dt>ISBN</dt><dd>9798341815650</dd></div>
         <div><dt>Available at</dt><dd>Barnes &amp; Noble</dd></div>
+        <div><dt>Official site</dt><dd><a href="https://theworldbefore.com" target="_blank" rel="noopener">theworldbefore.com</a></dd></div>
       </dl>
+      <div class="book-actions">
+        <a class="btn" href="https://theworldbefore.com" target="_blank" rel="noopener">Visit theworldbefore.com <span class="arrow" aria-hidden="true">↗</span></a>
+      </div>
     </div>
   </div>
 </div></section>

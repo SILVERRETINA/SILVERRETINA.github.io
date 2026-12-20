@@ -96,6 +96,12 @@ nav{position:sticky;top:0;z-index:50;background:rgba(8,8,10,.88);backdrop-filter
 .horizon-card .hinvite{color:var(--muted);font-size:15px;margin-top:6px;max-width:480px}
 .horizon-card .btn{gap:10px;flex:none}
 .horizon-card .btn .arrow{font-size:16px;line-height:1}
+.horizon-card .hactions{display:flex;flex-direction:column;gap:10px;flex:none}
+.horizon-card .btn.linkedin{background:transparent;color:var(--ink);border-color:#3a3a42}
+.horizon-card .btn.linkedin:hover{background:#0a66c2;border-color:#0a66c2;color:#fff}
+.horizon-card .btn.linkedin svg{width:18px;height:18px;flex:none;fill:#0a66c2}
+.horizon-card .btn.linkedin:hover svg{fill:#fff}
+@media(max-width:640px){.horizon-card .hactions{flex-direction:row;flex-wrap:wrap;width:100%}.horizon-card .hactions .btn{flex:1 1 200px;justify-content:center}}
 .hero .focus{display:flex;gap:0;flex-wrap:wrap;margin-top:44px;border-top:1px solid var(--line);max-width:900px}
 .hero .focus span{flex:1 1 180px;padding:16px 18px 4px 0;font-size:13px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--silver)}
 .hero .focus span b{display:block;font-family:"Archivo Narrow",sans-serif;color:var(--dim);font-size:12px;letter-spacing:.2em;margin-bottom:6px}
@@ -236,7 +242,10 @@ footer .brand{color:var(--muted)}
         <p class="hname">Michael Crigler <span>· Founder</span></p>
         <p class="hinvite">Join me in VR — follow my profile on Meta Horizon and come hang out in the worlds I'm building.</p>
       </div>
-      <a class="btn" href="https://horizon.meta.com/profile/117772587857931/" target="_blank" rel="noopener">Join me in VR <span class="arrow" aria-hidden="true">↗</span></a>
+      <div class="hactions">
+        <a class="btn" href="https://horizon.meta.com/profile/117772587857931/" target="_blank" rel="noopener">Join me in VR <span class="arrow" aria-hidden="true">↗</span></a>
+        <a class="btn linkedin" href="https://www.linkedin.com/in/michael-w-criglervfx/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>Connect on LinkedIn <span class="arrow" aria-hidden="true">↗</span></a>
+      </div>
     </div>
     <div class="focus"><span><b>01</b>Original IP</span><span><b>02</b>Storytelling</span><span><b>03</b>World Building</span></div>
     <div class="meta">
